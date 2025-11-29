@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<link rel="icon" href="logo.png">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="index.css">
+	<title>Spotify - Web Player: Music for everyone</title>
+</head>
+<body>
+		<div class="montserrat-uniquifier">
+		<div class="sidebar">
+			<div class="nav">
+				<div class="nav-option" style="opacity: 1;">
+					<i class="fa-solid fa-house"></i>
+					<a href="#">Home</a>
+				</div>
+				<div class="nav-option">
+					<i class="fa-solid fa-magnifying-glass"></i>
+					<a href="#">Search</a>
+			</div>
+					</div>
+			<div class="library">
+				<div class="option">
+					<div class="lib-option nav-option">
+						<img src="library_icon.png">
+						<a href="#">Your Library</a>
+					</div>
+					<div class="icon">
+						<i class="fa-solid fa-plus"></i>
+						<i class="fa-solid fa-arrow-right"></i>
+					</div>
+				</div>
+				<div class="lib-boxes">
+					<div class="box">
+						<p class="box-p1">Creat your own playlist</p>
+						<p class="box-p2">it's easy,we will help you</p>
+						<button class="badge">Creat Playlist</button>
+					</div>
+					<div class="box">
+						<p class="box-p1">let's find some poadcast to follow</p>
+						<p class="box-p2">we'll keep you updated</p>
+						<button class="badge">Browse poadcast</button>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="main-content">
+			<div class="navbar">
+				<div class="navbar-image">
+					<img src="backward_icon.png">
+				<img src="forward_icon.png"class="hide-1000">
+				</div>
+				<div class="navbar-icon">
+					<button class="badge nav-item hide-1000">Explore Premium</button>
+				<button id="install" class="badge nav-item"><i class="fa-solid fa-download" style="margin-right:5px"></i>Install App</button>
+				<i class="fa-solid fa-user"></i>
+				</div>
+			</div>
+
+			<h2>Recently Played</h2>
+				<div class="card-container">
+					<div class="card">
+						<img src="card1img.jpeg" class="card-img">
+						<p class="card-title">Top 50-Global</p>
+						<p class="card-info">Your daily updates of the most played track....</p>
+					</div>
+				</div>
+
+				<h2>Tranding Now</h2>
+				<div class="card-container">
+					<div class="card">
+						<img src="card2img.jpeg" class="card-img">
+						<p class="card-title">Maneeye Jeena Sona</p>
+						<p class="card-info">Your daily updates of the most played track....</p>
+					</div>
+					<div class="card">
+						<img src="card3img.jpeg" class="card-img">
+						<p class="card-title">Pasoori Nu</p>
+						<p class="card-info">Your daily updates of the most played track....</p>
+					</div>
+					<div class="card">
+						<img src="card4img.jpeg" class="card-img">
+						<p class="card-title">Raa Naa</p>
+						<p class="card-info">Your daily updates of the most played track....</p>
+					</div>
+				</div>
+
+				<h2>Top 50 Charts</h2>
+				<div class="card-container">
+					<div class="card">
+						<img src="card5img.jpeg" class="card-img">
+						<p class="card-title">Top songs-Global</p>
+						<p class="card-info">Your daily updates of the most played track....</p>
+					</div>
+					<div class="card">
+						<img src="card6img.jpeg" class="card-img">
+						<p class="card-title">Top song-India</p>
+						<p class="card-info">Your daily updates of the most played track....</p>
+					</div>
+					<div class="card">
+						<img src="card1img.jpeg" class="card-img">
+						<p class="card-title">Top 50-Global</p>
+						<p class="card-info">Your daily updates of the most played track....</p>
+					</div>
+				</div>
+				<div class="footer">
+			<div class="line"></div>
+		</div>
+		</div>
+		<div class="music-player">
+			<div class="left">
+				<div class="lefter">
+					<img src="card3img.jpeg">
+					<div class="songs-title">
+					<p class="nama">Pasoori</p>
+					<p class="director">directed by:NUSFAK</p>
+					</div>
+				</div>
+			</div>
+			<div class="middle">
+				<div class="music-icons">
+					<img src="player_icon1.png" class="iicon">
+					<img src="player_icon2.png" class="iicon">
+					<img src="player_icon3.png" class="iicon" style="height: 2rem; opacity: 1;">
+					<img src="player_icon4.png" class="iicon">
+				</div>
+				<div class="process-bar">
+					<span>00:00</span>
+					<input type="range" min="0" max="100" class="scroll-barr">
+					<span>3:33</span>
+				</div>
+			</div>
+			<div class="right">
+				<div class="copy-icon">
+					<i class="fa-solid fa-share" class="Mirinn"></i>
+					<i class="fa-solid fa-music" class="Mirinn"></i>
+					<i class="fa-solid fa-headphones" class="Mirinn"></i>
+					<input type="range">
+				</div>
+			</div>
+		</div>
+		</div>
+</body>
+</html>
